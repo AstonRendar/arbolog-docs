@@ -1,0 +1,15 @@
+@use "./variables.scss" as *;
+
+.page-title a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+
+  &::before {
+    content: "";
+    flex: none;
+    width: 2rem;
+    height: 2.75rem;
+    background: url("static/jade.svg") center / contain no-repeat;
+  }
+}

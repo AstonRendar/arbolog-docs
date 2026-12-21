@@ -2,6 +2,8 @@
 title: Jade documentation
 ---
 
+[← Jade website](https://astonrendar.github.io/jade/) · [Download](https://github.com/AstonRendar/jade/releases/latest)
+
 **Jade** is a notes app for Markdown files that live in a Git repository. You write
 notes linked with `[[wikilinks]]`, as in Obsidian, and Jade saves, commits, pulls and
 pushes them for you. Every device gets the same notes, and every note keeps its full

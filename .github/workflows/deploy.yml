@@ -59,6 +59,16 @@ jobs:
                     tertiary: "#84d3b0"
                     highlight: "rgba(86, 197, 149, 0.12)"
                     textHighlight: "#b3aa0288"
+            plugins:
+              - source: "@quartz-community/footer"
+                options:
+                  links:
+                    GitHub: null
+                    Discord Community: null
+                    Jade website: https://astonrendar.github.io/jade/
+                    Download: https://github.com/AstonRendar/jade/releases/latest
+                    Source code: https://github.com/AstonRendar/jade
+                    Report an issue: https://github.com/AstonRendar/jade/issues
 
   deploy:
     needs: build
