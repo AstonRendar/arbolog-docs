@@ -12,8 +12,8 @@ them in a launcher, a shortcut, a task manager or a web page.
 arbolog://open?vault=Notes&file=Projects/Plan
 ```
 
-- **`vault`**: the name of the vault's folder. It must be the open vault or one of your
-  recent vaults.
+- **`vault`**: the name of the vault's folder. It must be the open vault or one in
+  [[Vaults#My vaults|My vaults]].
 - **`path`**: instead of `vault`, the full path to the vault's folder:
   `arbolog://open?path=/Users/me/Notes&file=Plan`.
 - **`file`**: the note, by name or path, with or without `.md`. Without it, the vault opens

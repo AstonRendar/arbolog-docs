@@ -58,7 +58,9 @@ See [[Keyboard shortcuts]] for the defaults.
 | Manage workspaces | |
 | Open file recovery | |
 | Settings, Hotkeys | |
-| Open another vault | |
+| My vaults | |
+| Save to GitHub | |
+| Name this version | |
 | Find in note | `Mod+F` |
 | Find and replace | `Mod+Alt+F` |
 | Toggle checkbox status | `Mod+L` |

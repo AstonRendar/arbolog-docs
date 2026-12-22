@@ -14,8 +14,8 @@ storage:
 
 - **Clone repository** and **Create vault** put the vault inside the app. There is no
   *Open folder*.
-- The vault switcher lists every vault kept in the app.
-- **Delete** on the welcome screen removes a vault from the phone to free space. Changes
+- **My vaults** lists every vault kept in the app.
+- **Delete** in **My vaults** removes a vault from the phone to free space. Changes
   not yet synchronised are lost; the remote repository is not touched.
 
 The usual way to start is to [[Sign in with GitHub]] and clone the repository you already
@@ -25,13 +25,13 @@ use on your computer.
 
 - The ☰ button shows the sidebar: file tree, search and sync status. Tap outside it to
   close it.
-- The vault name at the top opens the vault switcher.
+- The vault name at the top opens **My vaults**.
 - Only the active pane is shown, even if the vault was split on desktop.
 - Selecting text uses the system's menu (copy, paste…) instead of Arbolog's right-click menu.
 
 ## What is different
 
-- **Commits** are named after the phone's model: `Sync from Pixel 8`.
+- **Versions** name the phone's model below their description: `Sync from Pixel 8`.
 - **Deleted files** go to the vault's `.trash` folder when the setting says *system trash*,
   since Android has none.
 - **Export to PDF** and **pop-out windows** are not available.

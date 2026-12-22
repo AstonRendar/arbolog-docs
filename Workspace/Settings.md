@@ -13,6 +13,8 @@ in its `.obsidian/` folder, so they follow the vault to every device and to Obsi
 
 - **Language**: English, Español, 简体中文 or Català, or *Same as the system*.
 - **Theme**: *Light*, *Dark* or *Same as the system*.
+- **Upload changes**: *Automatically* or *When I press the button*
+  ([[How sync works#Automatically or by hand]]).
 - **Sync every (minutes, 0 = off)**: the automatic sync interval, 5 by default
   ([[How sync works]]).
 - **GitHub**: [[Sign in with GitHub]], sign out, or paste a token instead
@@ -30,7 +32,7 @@ With a vault open:
 - **Appearance** (below).
 - **Remote repository**: the address the vault syncs with. Changing it connects the vault
   to another repository. If the vault is not versioned yet, **Version this folder** appears
-  instead ([[Vaults#Create a vault]]).
+  ([[Vaults#Save a vault to GitHub]]).
 
 ## Appearance
 

@@ -9,8 +9,8 @@ Arbolog keeps two kinds of history for every note.
 
 Every sync commits your changes, so every synced version of a note is in the repository.
 Open the **History** tab of the side panel to list the versions of the open note, newest
-first. Each shows its commit message (such as `Sync from MacBook`, which names the
-device), its date and its author.
+first. Each shows its description (yours, or one such as `Update Home and Glossary`: see
+[[How sync works#Automatically or by hand]]), its date and its author.
 
 - Select a version to read it.
 - Choose **Restore this version** to bring it back. The restored text becomes a new edit,

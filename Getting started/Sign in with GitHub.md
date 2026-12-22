@@ -9,8 +9,8 @@ sees your GitHub password.
 
 ## Sign in
 
-1. In [[Settings]] (the ⚙ button in the sidebar), or on the **Clone repository** screen,
-   choose **Sign in with GitHub**.
+1. The first time you open Arbolog, choose **Connect with GitHub**. Later, choose **Sign in with
+   GitHub** in [[Settings]] (the ⚙ button in the sidebar) or on the **Clone repository** screen.
 2. Arbolog shows a short code. Choose **Copy code**, then **Open GitHub**.
 3. On GitHub, paste the code and authorise *Arbolog Notes Sync*.
 4. Back in Arbolog, the sign-in completes on its own. Settings now says **Signed in with GitHub**.
@@ -34,9 +34,18 @@ Settings → Applications → Installed GitHub Apps → Arbolog Notes Sync → C
 
 ## What the app may do
 
-*Arbolog Notes Sync* asks for one permission: **Contents: read and write** on the
-repositories you choose. It cannot see issues, pull requests, settings or any repository
-you did not select.
+*Arbolog Notes Sync* asks for two permissions:
+
+- **Contents: read and write**, on the repositories you choose.
+- **Repository creation**, to [[Vaults#Save a vault to GitHub|save a vault to GitHub]]. Arbolog
+  can also use the repositories it creates, without you adding them.
+
+It cannot delete repositories, and it cannot see issues, pull requests, settings or any other
+repository you did not select.
+
+If you installed the app before it could create repositories, GitHub asks you to accept the new
+permission: open *GitHub → Settings → Applications → Installed GitHub Apps → Arbolog Notes Sync*
+and review the request.
 
 Its tokens expire after a few hours, and Arbolog renews them in the background. They are kept
 in your system's credential store (Keychain on macOS, the Secret Service on Linux,
