@@ -58,5 +58,13 @@ Look in the system trash or the vault's `.trash` folder, depending on the
 
 ## Report a problem
 
-[Open an issue](https://github.com/AstonRendar/arbolog/issues) on GitHub, with your system,
-Arbolog's version and the steps to reproduce it.
+When Arbolog fails in a way you cannot solve, the message has a **Report the error** button. It
+opens an issue on GitHub already filled in with Arbolog's version, your system and the technical
+code of the error. Tell what you were doing, review it and send it: you need a GitHub account, and
+the issue is public.
+
+Arbolog sends nothing on its own, and the report never includes your notes, their names or your
+folders.
+
+For anything else, [open an issue](https://github.com/AstonRendar/arbolog/issues) with your
+system, Arbolog's version and the steps to reproduce it.
