@@ -3,7 +3,7 @@ title: Links and embeds
 aliases: [Wikilinks, Internal links, Embeds, Block references]
 ---
 
-Links turn a folder of notes into a web of ideas. Jade understands both Obsidian's
+Links turn a folder of notes into a web of ideas. Arbolog understands both Obsidian's
 wikilinks and ordinary Markdown links, and keeps them working when you rename or move
 notes.
 
@@ -18,12 +18,12 @@ notes.
 | `[[#Budget]]` | a heading of the current note |
 | `[[Projects/Plan]]` | *Plan* in the *Projects* folder, when the name alone is ambiguous |
 
-Type `[[` and Jade suggests notes as you type (`![[` suggests every file). The link is
+Type `[[` and Arbolog suggests notes as you type (`![[` suggests every file). The link is
 written in the format set in Files and links. After the name, type `#` to pick a heading,
-or `#^` to pick a block: when the block has no id yet, Jade adds one (`^a1b2c3`) at the end
+or `#^` to pick a block: when the block has no id yet, Arbolog adds one (`^a1b2c3`) at the end
 of it.
 
-A link needs only the note's name, not its folder. When several notes share a name, Jade
+A link needs only the note's name, not its folder. When several notes share a name, Arbolog
 picks the one with the shortest path; add part of the folder to choose another.
 
 ## Markdown links
@@ -37,7 +37,7 @@ picks the one with the shortest path; add part of the folder to choose another.
 
 Paths can be relative to the note (`./`, `../`). Spaces are written as `%20`.
 
-Whether Jade writes new links as wikilinks or Markdown links, and with the shortest,
+Whether Arbolog writes new links as wikilinks or Markdown links, and with the shortest,
 relative or absolute path, is set in [[Files and folders#Files and links settings|Files and links]].
 
 ## Following links
@@ -69,7 +69,7 @@ types. When the target cannot be found, the embed says so.
 
 ## Renaming keeps links working
 
-When you rename or move a note, folder or attachment in Jade, every link to it in the
+When you rename or move a note, folder or attachment in Arbolog, every link to it in the
 vault is updated: wikilinks and Markdown links, headings, aliases and embeds included. See
 [[Files and folders#Rename and move]].
 

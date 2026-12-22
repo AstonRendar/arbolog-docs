@@ -3,7 +3,7 @@ title: Note history
 aliases: [History, Version history, File recovery]
 ---
 
-Jade keeps two kinds of history for every note.
+Arbolog keeps two kinds of history for every note.
 
 ## History (from Git)
 
@@ -27,7 +27,7 @@ or on GitHub.
 
 ## File recovery (snapshots on this device)
 
-Like Obsidian's *File recovery* core plugin, Jade takes a local snapshot of a note each
+Like Obsidian's *File recovery* core plugin, Arbolog takes a local snapshot of a note each
 time you save it, at most one every five minutes per note, and keeps snapshots for seven
 days. This covers edits made between syncs and in vaults that are not versioned.
 
@@ -37,5 +37,5 @@ Run **Open file recovery** from the [[Command palette and hotkeys|command palett
 2. Choose a snapshot to read it.
 3. Choose **Restore** to write it back.
 
-Snapshots are stored in Jade's own data folder, outside the vault. They are never
+Snapshots are stored in Arbolog's own data folder, outside the vault. They are never
 synchronised and never committed.

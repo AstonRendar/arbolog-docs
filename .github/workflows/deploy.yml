@@ -28,11 +28,11 @@ jobs:
           configuration: |
             extends: default
             configuration:
-              pageTitle: Jade documentation
+              pageTitle: Arbolog documentation
               enablePopovers: true
               analytics: null
               locale: en-GB
-              baseUrl: astonrendar.github.io/jade-docs
+              baseUrl: astonrendar.github.io/arbolog-docs
               ignorePatterns:
                 - .obsidian
                 - .trash
@@ -65,10 +65,10 @@ jobs:
                   links:
                     GitHub: null
                     Discord Community: null
-                    Jade website: https://astonrendar.github.io/jade/
-                    Download: https://github.com/AstonRendar/jade/releases/latest
-                    Source code: https://github.com/AstonRendar/jade
-                    Report an issue: https://github.com/AstonRendar/jade/issues
+                    Arbolog website: https://astonrendar.github.io/arbolog/
+                    Download: https://github.com/AstonRendar/arbolog/releases/latest
+                    Source code: https://github.com/AstonRendar/arbolog
+                    Report an issue: https://github.com/AstonRendar/arbolog/issues
 
   deploy:
     needs: build

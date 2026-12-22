@@ -3,7 +3,7 @@ title: Obsidian compatibility
 aliases: [Obsidian, .obsidian folder]
 ---
 
-A vault opens in both Jade and Obsidian. Jade uses the same file formats and the same
+A vault opens in both Arbolog and Obsidian. Arbolog uses the same file formats and the same
 settings files, so you can switch between the two apps, or use both on different devices.
 
 ## Same formats
@@ -17,10 +17,10 @@ settings files, so you can switch between the two apps, or use both on different
 
 ## The `.obsidian` folder
 
-Jade reads Obsidian's settings and writes only these, in the format Obsidian writes,
+Arbolog reads Obsidian's settings and writes only these, in the format Obsidian writes,
 keeping every other key as it is:
 
-| File | What Jade writes |
+| File | What Arbolog writes |
 |---|---|
 | `app.json` | properties display, spellcheck, Vim mode, live preview, and the *Files and links* settings |
 | `appearance.json` | font size, accent colour, fonts, enabled CSS snippets |
@@ -30,7 +30,7 @@ keeping every other key as it is:
 | `hotkeys.json` | hotkeys |
 | `command-palette.json` | pinned commands |
 
-Jade only reads:
+Arbolog only reads:
 
 | File | Used for |
 |---|---|
@@ -46,7 +46,7 @@ needless commits.
 
 ## Core plugins
 
-Jade has its own version of most of Obsidian's core plugins: backlinks, outgoing links,
+Arbolog has its own version of most of Obsidian's core plugins: backlinks, outgoing links,
 bookmarks, canvas, command palette, daily notes, file recovery, graph view, note composer,
 outline, page preview, properties view, random note, search, slash commands, slides, tags
 view, templates, unique note creator, word count, workspaces, audio recorder, Bases and
@@ -54,7 +54,7 @@ footnotes view.
 
 ## Not supported
 
-- **Community plugins** and themes. Their files are left untouched, but Jade does not run
+- **Community plugins** and themes. Their files are left untouched, but Arbolog does not run
   them.
-- **Obsidian Sync** and **Obsidian Publish**: Jade syncs with Git instead.
+- **Obsidian Sync** and **Obsidian Publish**: Arbolog syncs with Git instead.
 - **Web viewer**: web links open in your browser.

@@ -8,7 +8,7 @@ links.
 
 ## Merge a note into another
 
-Run **Merge current file with another file…** and pick the note to merge into. Jade:
+Run **Merge current file with another file…** and pick the note to merge into. Arbolog:
 
 1. appends the open note's text to the other note,
 2. joins their [[Properties]] (lists are combined),

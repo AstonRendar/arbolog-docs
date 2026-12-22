@@ -3,13 +3,13 @@ title: Templates
 ---
 
 A template is a note whose content you insert into other notes: a meeting skeleton, a
-book review, a weekly plan. Jade uses the same templates folder and settings as
+book review, a weekly plan. Arbolog uses the same templates folder and settings as
 Obsidian's *Templates* core plugin.
 
 ## Set up the templates folder
 
-Jade reads the settings from `.obsidian/templates.json`. If you have set up templates in
-Obsidian, Jade already uses them. Otherwise, create a folder for your templates (say
+Arbolog reads the settings from `.obsidian/templates.json`. If you have set up templates in
+Obsidian, Arbolog already uses them. Otherwise, create a folder for your templates (say
 `Templates`) and the file `.obsidian/templates.json`:
 
 ```json

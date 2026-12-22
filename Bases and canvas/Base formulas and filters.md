@@ -137,7 +137,7 @@ formulas:
 
 `keys()` and `values()`.
 
-For anything this page does not cover, Jade follows
+For anything this page does not cover, Arbolog follows
 [Obsidian's Bases syntax](https://help.obsidian.md/bases/syntax), so expressions written
-for Obsidian should work in Jade. If one does not, please
-[open an issue](https://github.com/AstonRendar/jade/issues).
+for Obsidian should work in Arbolog. If one does not, please
+[open an issue](https://github.com/AstonRendar/arbolog/issues).

@@ -6,7 +6,7 @@ aliases: [Command palette, Hotkeys, Slash commands, Commands]
 ## Command palette
 
 Press `Cmd/Ctrl+P`, or choose the palette button in the sidebar, to see every command of
-Jade. Type part of a command's name to filter the list; letters only need to appear in
+Arbolog. Type part of a command's name to filter the list; letters only need to appear in
 order. Press Enter to run the highlighted command.
 
 With nothing typed, the palette lists **pinned** commands first, then the ones you used
@@ -33,7 +33,7 @@ key of every command.
 - A hotkey used by two commands is marked *Another command uses this hotkey*.
 
 Hotkeys are stored in the vault's `.obsidian/hotkeys.json`, with Obsidian's command ids
-where Obsidian has the same command, so hotkeys you set in Obsidian work in Jade and the
+where Obsidian has the same command, so hotkeys you set in Obsidian work in Arbolog and the
 other way round. `Mod` means `Cmd` on macOS and `Ctrl` elsewhere.
 
 See [[Keyboard shortcuts]] for the defaults.

@@ -4,7 +4,7 @@ aliases: [Attachments, Images, Audio recorder, Embed files]
 ---
 
 Any file can live in a vault next to your notes: images, recordings, videos, PDFs,
-spreadsheets. Jade syncs them like notes, up to 100 MB per file (GitHub's limit).
+spreadsheets. Arbolog syncs them like notes, up to 100 MB per file (GitHub's limit).
 
 ## Add an image or file
 
@@ -12,7 +12,7 @@ spreadsheets. Jade syncs them like notes, up to 100 MB per file (GitHub's limit)
 - **Drag** files from your computer onto the note.
 - Run **Insert image** (command palette, `/` menu or right-click) to pick a file.
 
-Jade copies the file into the attachment folder and inserts an embed such as
+Arbolog copies the file into the attachment folder and inserts an embed such as
 `![[Pasted image.png]]`. If the name is taken, it adds ` 1`, ` 2`…
 
 The **attachment folder** is set in [[Files and folders#Files and links settings|Files and
@@ -32,7 +32,7 @@ Markdown image syntax works too: `![alt text](photo.png)`.
 
 ## Image size
 
-Images show below their line in the editor. Drag the corner of an image's frame to resize it. Jade writes the width into the
+Images show below their line in the editor. Drag the corner of an image's frame to resize it. Arbolog writes the width into the
 embed, as Obsidian does: `![[photo.png|300]]`.
 
 ## Working with an image

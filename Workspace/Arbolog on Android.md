@@ -1,15 +1,15 @@
 ---
-title: Jade on Android
+title: Arbolog on Android
 aliases: [Android, Mobile, Phone]
 ---
 
-Jade on Android is the same app as on desktop, laid out for a phone. Install it from the
-`.apk` of the [latest release](https://github.com/AstonRendar/jade/releases/latest)
-([[Install Jade]]).
+Arbolog on Android is the same app as on desktop, laid out for a phone. Install it from the
+`.apk` of the [latest release](https://github.com/AstonRendar/arbolog/releases/latest)
+([[Install Arbolog]]).
 
 ## Vaults live inside the app
 
-Android does not let apps work freely in any folder, so Jade keeps its vaults in its own
+Android does not let apps work freely in any folder, so Arbolog keeps its vaults in its own
 storage:
 
 - **Clone repository** and **Create vault** put the vault inside the app. There is no
@@ -27,7 +27,7 @@ use on your computer.
   close it.
 - The vault name at the top opens the vault switcher.
 - Only the active pane is shown, even if the vault was split on desktop.
-- Selecting text uses the system's menu (copy, paste…) instead of Jade's right-click menu.
+- Selecting text uses the system's menu (copy, paste…) instead of Arbolog's right-click menu.
 
 ## What is different
 

@@ -109,7 +109,7 @@ link to the note it is in: `file.hasLink(this.file)`.
 
 ## The `.base` file
 
-A base is YAML. Jade keeps every key it does not manage, so settings made in Obsidian are
+A base is YAML. Arbolog keeps every key it does not manage, so settings made in Obsidian are
 never lost.
 
 ```yaml
