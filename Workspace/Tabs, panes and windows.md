@@ -17,7 +17,7 @@ Each note you open gets a tab at the top of the main area.
 Right-click a tab for **Close**, **Close other tabs**, **Close all tabs**, **Split right**,
 **Split down**, **Stack tabs** and, on desktop, **Move to new window**.
 
-Jade remembers the open tabs of each vault and reopens them next time.
+Arbolog remembers the open tabs of each vault and reopens them next time.
 
 ## Split panes
 

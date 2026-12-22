@@ -16,7 +16,7 @@ name to filter.
 When you switch:
 
 1. Pending edits are saved and committed on the current branch first.
-2. Jade checks out the other branch. A remote branch you have never used on this device is
+2. Arbolog checks out the other branch. A remote branch you have never used on this device is
    created locally and set to track the remote one.
 
 From then on, syncs commit to, pull and push that branch.
@@ -25,5 +25,5 @@ From then on, syncs commit to, pull and push that branch.
 
 - The branch is chosen **per device** and is not stored in the vault: your phone can stay
   on `main` while your laptop works on another branch.
-- Jade does not create, merge or delete branches. Do that with Git or on GitHub; Jade
+- Arbolog does not create, merge or delete branches. Do that with Git or on GitHub; Arbolog
   sees the result at the next sync.

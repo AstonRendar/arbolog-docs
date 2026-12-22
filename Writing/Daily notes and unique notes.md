@@ -9,7 +9,7 @@ aliases: [Daily notes, Journal, Unique note, Zettelkasten]
 opens the note for today, creating it the first time. Use it as a journal, a log or an
 inbox.
 
-Jade reads Obsidian's *Daily notes* settings from `.obsidian/daily-notes.json`:
+Arbolog reads Obsidian's *Daily notes* settings from `.obsidian/daily-notes.json`:
 
 ```json
 {

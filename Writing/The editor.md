@@ -15,7 +15,7 @@ Notes are plain Markdown. The editor shows them in one of three ways:
 
 The word and character count of the note is shown at the bottom.
 
-Jade saves automatically 600 ms after you stop typing. There is no save button;
+Arbolog saves automatically 600 ms after you stop typing. There is no save button;
 `Cmd/Ctrl+S` synchronises instead ([[How sync works]]).
 
 ## Commands inside a note
@@ -66,7 +66,7 @@ left, centre or right. See [[Markdown syntax#Tables]].
 ## Folding
 
 Headings and lists can be folded with the chevron next to them in the gutter. The commands *Toggle fold*,
-*Fold all* and *Unfold all* do the same from the keyboard. Jade remembers folds per note.
+*Fold all* and *Unfold all* do the same from the keyboard. Arbolog remembers folds per note.
 Headings can also be folded from the [[Outline]].
 
 ## Spellcheck and Vim
@@ -78,7 +78,7 @@ In [[Settings]]:
 
 Text in right-to-left scripts (Arabic, Hebrew…) is laid out right to left, line by line.
 
-Both settings are stored in the vault's `.obsidian/app.json`, so Obsidian and Jade share them.
+Both settings are stored in the vault's `.obsidian/app.json`, so Obsidian and Arbolog share them.
 
 ## Properties
 

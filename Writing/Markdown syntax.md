@@ -3,8 +3,8 @@ title: Markdown syntax
 aliases: [Formatting, Callouts, Math, Mermaid, Footnotes]
 ---
 
-Jade uses the same Markdown as Obsidian: CommonMark and GitHub Flavored Markdown, plus
-Obsidian's extensions. A note written in Jade looks the same in Obsidian, and the other
+Arbolog uses the same Markdown as Obsidian: CommonMark and GitHub Flavored Markdown, plus
+Obsidian's extensions. A note written in Arbolog looks the same in Obsidian, and the other
 way round.
 
 ## Text
@@ -85,7 +85,7 @@ Add `-` after the type to make the callout folded, or `+` to make it foldable bu
 
 ## Maths
 
-Jade renders LaTeX with KaTeX.
+Arbolog renders LaTeX with KaTeX.
 
 ```markdown
 Inline: $e^{i\pi} + 1 = 0$

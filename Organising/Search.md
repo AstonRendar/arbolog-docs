@@ -18,7 +18,7 @@ To open a note by name without searching its text, use `Cmd/Ctrl+O`.
 
 ## Search syntax
 
-Jade understands Obsidian's search syntax. Searches ignore case unless you use
+Arbolog understands Obsidian's search syntax. Searches ignore case unless you use
 `match-case:`.
 
 | Query | Finds notes that contain |
@@ -55,4 +55,4 @@ Files listed as [[Files and folders#Excluded files|excluded]] are left out of th
 ## Search from elsewhere
 
 - `Cmd/Ctrl+click` a `#tag` in a note, or click it in [[Tags]], to search for it.
-- A `jade://search` link opens a search from another app ([[Jade links]]).
+- An `arbolog://search` link opens a search from another app ([[Arbolog links]]).

@@ -8,12 +8,12 @@ aliases: [Errors, FAQ, Problems]
 | Message | What to do |
 |---|---|
 | *The repository needs a token. Add one in Settings.* | [[Sign in with GitHub]], or paste a token ([[Other Git hosts and tokens]]). |
-| *The repository rejected the token.* | The token expired, was revoked, or cannot reach this repository. Sign in again, or on GitHub add the repository to *Jade Notes Sync*'s list ([[Sign in with GitHub#Choose which repositories Jade may use]]). |
-| *The repository cannot be reached. Check your connection.* | You are offline or the host is down. Your edits are safe; Jade tries again at the next sync. |
+| *The repository rejected the token.* | The token expired, was revoked, or cannot reach this repository. Sign in again, or on GitHub add the repository to *Arbolog Notes Sync*'s list ([[Sign in with GitHub#Choose which repositories Arbolog may use]]). |
+| *The repository cannot be reached. Check your connection.* | You are offline or the host is down. Your edits are safe; Arbolog tries again at the next sync. |
 | *Another device kept changing the repository. Try again.* | Several devices pushed at the same time. Choose **Sync now** again. |
 | *“…” is larger than 100 MB and cannot be synchronised.* | Move that file out of the vault, or add it to `.gitignore`. GitHub refuses files over 100 MB. |
 | *This vault is not versioned yet.* | Use **Version this folder** in [[Settings]] ([[Vaults#Create a vault]]). |
-| *“…” is not a repository address Jade can use.* | Use the HTTPS address of the repository, such as `https://github.com/me/notes.git`. |
+| *“…” is not a repository address Arbolog can use.* | Use the HTTPS address of the repository, such as `https://github.com/me/notes.git`. |
 | *The system keychain is not available.* | On Linux, install and unlock a Secret Service keyring (GNOME Keyring or KWallet). |
 | *The sign-in code expired. Start again.* | Choose **Sign in with GitHub** again and enter the new code sooner. |
 | *GitHub sign-in was cancelled.* | Authorisation was refused on GitHub. Start again and choose *Authorize*. |
@@ -25,7 +25,7 @@ aliases: [Errors, FAQ, Problems]
 
 ### I don't see my repository when cloning
 
-Jade only sees the repositories you allowed *Jade Notes Sync* to reach. Choose **Choose
+Arbolog only sees the repositories you allowed *Arbolog Notes Sync* to reach. Choose **Choose
 repositories on GitHub**, add it, then **Reload**.
 
 ### A note appeared with "(conflict …)" in its name
@@ -38,15 +38,15 @@ Check the sync status at the bottom of the sidebar on both devices. If it says *
 choose **Sync now**. If it says *local only*, the vault has no remote: add one in
 [[Settings]].
 
-### macOS says Jade is damaged
+### macOS says Arbolog is damaged
 
-The app is not signed yet. Run `xattr -cr /Applications/Jade.app` in Terminal and open it
-again ([[Install Jade]]).
+The app is not signed yet. Run `xattr -cr /Applications/Arbolog.app` in Terminal and open it
+again ([[Install Arbolog]]).
 
 ### Links broke after I moved notes
 
-Links are updated only when you rename or move notes inside Jade (or Obsidian). Fix them
-by renaming the notes back, then moving them in Jade.
+Links are updated only when you rename or move notes inside Arbolog (or Obsidian). Fix them
+by renaming the notes back, then moving them in Arbolog.
 
 ### I deleted a note by mistake
 
@@ -56,5 +56,5 @@ Look in the system trash or the vault's `.trash` folder, depending on the
 
 ## Report a problem
 
-[Open an issue](https://github.com/AstonRendar/jade/issues) on GitHub, with your system,
-Jade's version and the steps to reproduce it.
+[Open an issue](https://github.com/AstonRendar/arbolog/issues) on GitHub, with your system,
+Arbolog's version and the steps to reproduce it.

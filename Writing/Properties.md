@@ -29,14 +29,14 @@ The note's text starts here.
 In live preview the block is shown as a small form:
 
 - **Add property** adds a field: type its name, then its value.
-- Click a value to change it. Lists take one value at a time; Jade suggests values used
+- Click a value to change it. Lists take one value at a time; Arbolog suggests values used
   elsewhere in the vault.
 - **Remove** (×) deletes a property or a single value of a list.
 
 The **Properties** tab of the side panel shows the same form, which is handy when the
 properties are hidden in the note.
 
-If the YAML is not valid, Jade says so and leaves the block as text for you to fix.
+If the YAML is not valid, Arbolog says so and leaves the block as text for you to fix.
 
 ## Types
 

@@ -16,12 +16,12 @@ The sidebar's file tree shows every file and folder of the vault, except hidden 
   folder**, **New base**, **New canvas**, **Bookmark**, **Rename** and **Delete**.
 - The buttons at the top of the sidebar create a note or folder at the vault's root.
 
-The tree follows changes made outside Jade, such as files added by a sync, another app or
+The tree follows changes made outside Arbolog, such as files added by a sync, another app or
 your file manager.
 
 ## Rename and move
 
-Choose **Rename**, type the new name and press Enter. Jade updates **every link** to the
+Choose **Rename**, type the new name and press Enter. Arbolog updates **every link** to the
 renamed note, folder or attachment across the vault: wikilinks and Markdown links,
 headings, aliases and embeds, relative paths included. Renaming a folder moves everything
 inside it and updates the links to all of it.
@@ -29,8 +29,8 @@ inside it and updates the links to all of it.
 A name that contains `/` moves the file into that subfolder: renaming *Plan* to
 `Archive/Plan` moves it into the *Archive* folder next to it.
 
-> [!warning] Rename inside Jade
-> Links are only updated when the rename happens in Jade (or Obsidian). If you rename or
+> [!warning] Rename inside Arbolog
+> Links are only updated when the rename happens in Arbolog (or Obsidian). If you rename or
 > move notes with your file manager, links to them break.
 
 ## Delete
@@ -58,7 +58,7 @@ folder).
 
 ### New link format
 
-How Jade writes the links it inserts (autocomplete, attachments, [[Note composer]]…):
+How Arbolog writes the links it inserts (autocomplete, attachments, [[Note composer]]…):
 
 - **Shortest path when possible**: just the name, `[[Plan]]`, unless another file has the
   same name.
@@ -83,7 +83,7 @@ One filter per line: a path prefix (`Archive/`) or a regular expression between 
 ### Deleted files
 
 - **Move to system trash** (default): the desktop's trash. On Android, which has none,
-  Jade uses the `.trash` folder instead.
+  Arbolog uses the `.trash` folder instead.
 - **Move to Obsidian trash (.trash folder)**: a hidden `.trash` folder in the vault, which
   is synchronised like the rest.
 - **Permanently delete**.

@@ -46,6 +46,6 @@ With a vault open:
 
 A snippet is a `.css` file in the vault's `.obsidian/snippets/` folder. Put files there
 (with your file manager, or in Obsidian) and turn them on in **Appearance**. They apply to
-Jade's whole window, so you can restyle headings, callouts or anything else. Snippets
-written for Obsidian may target Obsidian's own class names, which Jade does not always
+Arbolog's whole window, so you can restyle headings, callouts or anything else. Snippets
+written for Obsidian may target Obsidian's own class names, which Arbolog does not always
 share.

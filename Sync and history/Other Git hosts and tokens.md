@@ -14,16 +14,16 @@ Bitbucket, Gitea, Forgejo or your own server.
    with *Contents: Read and write*, is enough.
 2. In [[Settings]], paste it into **Or paste a GitHub token** and choose **Save**.
 
-Jade checks the token and stores it in the system's credential store. Settings then says a
+Arbolog checks the token and stores it in the system's credential store. Settings then says a
 token is stored: type a new one to replace it, or choose **Remove token** to delete it.
 
-Jade sends the token as the password, with the user name `x-access-token`. Hosts that
+Arbolog sends the token as the password, with the user name `x-access-token`. Hosts that
 accept a token whatever the user name (GitHub and GitLab do) work this way.
 
 ## Repository addresses
 
 - Use the **HTTPS** address, such as `https://gitlab.com/me/notes.git`.
-- An **SSH** address (`git@github.com:me/notes.git`) is also accepted: Jade keeps it in the
+- An **SSH** address (`git@github.com:me/notes.git`) is also accepted: Arbolog keeps it in the
   repository's settings but talks to the host over HTTPS. SSH keys are not used.
 - A public repository needs no token to clone, only to push.
 - A local folder (`file:///path/to/repo.git`) works as a remote too.

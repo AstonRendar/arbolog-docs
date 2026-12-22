@@ -39,5 +39,5 @@ the [[Command palette and hotkeys|command palette]].
   colours or *No colour*.
 - `Delete` removes the selection, together with its arrows.
 
-Changes are saved half a second after you stop, and when you close the canvas. Keys Jade
+Changes are saved half a second after you stop, and when you close the canvas. Keys Arbolog
 does not use (for example, from Obsidian plugins) are kept in the file.

@@ -1,28 +1,28 @@
 ---
-title: Jade documentation
+title: Arbolog documentation
 ---
 
-[← Jade website](https://astonrendar.github.io/jade/) · [Download](https://github.com/AstonRendar/jade/releases/latest)
+[← Arbolog website](https://astonrendar.github.io/arbolog/) · [Download](https://github.com/AstonRendar/arbolog/releases/latest)
 
-**Jade** is a notes app for Markdown files that live in a Git repository. You write
-notes linked with `[[wikilinks]]`, as in Obsidian, and Jade saves, commits, pulls and
+**Arbolog** is a notes app for Markdown files that live in a Git repository. You write
+notes linked with `[[wikilinks]]`, as in Obsidian, and Arbolog saves, commits, pulls and
 pushes them for you. Every device gets the same notes, and every note keeps its full
 history, without you having to know Git.
 
-This documentation is itself a Jade vault: you can clone
-[AstonRendar/jade-docs](https://github.com/AstonRendar/jade-docs) and open it in Jade.
+This documentation is itself an Arbolog vault: you can clone
+[AstonRendar/arbolog-docs](https://github.com/AstonRendar/arbolog-docs) and open it in Arbolog.
 
 ## Getting started
 
-- [[Install Jade]]: installers for macOS, Linux, Windows and Android.
+- [[Install Arbolog]]: installers for macOS, Linux, Windows and Android.
 - [[Vaults]]: open a folder, create a vault or clone a repository.
-- [[Sign in with GitHub]]: let Jade reach the repositories you choose.
+- [[Sign in with GitHub]]: let Arbolog reach the repositories you choose.
 - [[Your first notes]]: create notes, link them and find your way around.
 
 ## Sync and history
 
-- [[How sync works]]: what happens each time Jade synchronises.
-- [[Conflicts]]: what Jade does when two devices change the same note.
+- [[How sync works]]: what happens each time Arbolog synchronises.
+- [[Conflicts]]: what Arbolog does when two devices change the same note.
 - [[Note history]]: see and restore earlier versions, and recover unsynchronised edits.
 - [[Branches]]: work on another branch of the repository.
 - [[Other Git hosts and tokens]]: GitLab, Gitea, your own server or a personal token.
@@ -59,11 +59,11 @@ This documentation is itself a Jade vault: you can clone
 - [[Workspaces]]: save and load layouts.
 - [[Settings]]: language, theme, sync interval, editor, files and links, appearance.
 - [[Export to PDF]] and [[Slides]].
-- [[Jade on Android]]: what is different on the phone.
+- [[Arbolog on Android]]: what is different on the phone.
 
 ## Reference
 
-- [[Obsidian compatibility]]: what Jade reads and writes in `.obsidian/`.
-- [[Jade links]]: open notes and searches from other apps with `jade://` links.
+- [[Obsidian compatibility]]: what Arbolog reads and writes in `.obsidian/`.
+- [[Arbolog links]]: open notes and searches from other apps with `arbolog://` links.
 - [[Keyboard shortcuts]]: the default hotkeys.
 - [[Troubleshooting]]: error messages and what to do about them.

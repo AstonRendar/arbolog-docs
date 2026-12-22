@@ -10,7 +10,7 @@ title: Your first notes
 - **Side panel** (right): information about the open note: backlinks, outgoing links,
   local graph, outline, footnotes, tags, bookmarks, properties and history.
 
-On a phone the sidebar slides in from the ☰ button: see [[Jade on Android]].
+On a phone the sidebar slides in from the ☰ button: see [[Arbolog on Android]].
 
 ## Create a note
 
@@ -19,12 +19,12 @@ Choose **New note** in the sidebar, or right-click a folder in the file tree and
 `Meeting notes` becomes `Meeting notes.md`. Where new notes go is set in
 [[Files and folders#Where new notes go|Files and links]].
 
-Write. There is no save button: Jade saves to disk a fraction of a second after you stop
+Write. There is no save button: Arbolog saves to disk a fraction of a second after you stop
 typing, and commits and pushes on the next sync.
 
 ## Link notes
 
-Type `[[` and start typing the name of another note. Jade suggests matching notes; press
+Type `[[` and start typing the name of another note. Arbolog suggests matching notes; press
 Enter to insert the link. In live preview, the link shows as its title:
 
 ```markdown
@@ -39,13 +39,13 @@ link creates it. See [[Links and embeds]] for headings, aliases and embeds.
 - `Cmd/Ctrl+O` opens a note by name.
 - `Cmd/Ctrl+Shift+F` searches the text of every note ([[Search]]).
 - `Cmd/Ctrl+P` opens the [[Command palette and hotkeys|command palette]]: every action of
-  Jade by name.
+  Arbolog by name.
 - Typing `/` at the start of a word in a note opens the same commands inline.
 
 ## Synchronise
 
 The sync status at the bottom of the sidebar shows how many changes are pending and the
-current branch. Jade synchronises on its own every five minutes; choose **Sync now** or
+current branch. Arbolog synchronises on its own every five minutes; choose **Sync now** or
 press `Cmd/Ctrl+S` to do it at once. See [[How sync works]].
 
 ## Next steps
