@@ -8,6 +8,7 @@ aliases: [Tabs, Split panes, Panes, Pop-out windows, Stacked tabs]
 Each note you open gets a tab at the top of the main area.
 
 - A click on a note opens it in the **current tab**.
+- The **+** button next to the tabs asks which note to open and opens it in a **new tab**.
 - `Cmd/Ctrl+click` a note in the file tree, search or Preview, `Cmd/Ctrl+Shift+click` a
   link in the editor, or middle-click, to open it in a **new tab**.
 - `Ctrl+Tab` and `Ctrl+Shift+Tab` go to the next and previous tab. `Cmd/Ctrl+W` closes the
