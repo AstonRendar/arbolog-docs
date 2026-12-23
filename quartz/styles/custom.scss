@@ -13,3 +13,54 @@
     background: url("static/arbolog.svg") center / contain no-repeat;
   }
 }
+
+.languages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.75rem;
+  font-size: 0.9rem;
+
+  a {
+    color: var(--gray);
+
+    &[aria-current] {
+      color: var(--secondary);
+      font-weight: 600;
+    }
+  }
+}
+
+@media all and ($mobile) {
+  .page > #quartz-body .sidebar.left:has(> .languages) {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+
+    > .page-title {
+      flex: 1;
+      font-size: 0.9rem;
+      line-height: 1.25;
+
+      a {
+        gap: 0.3rem;
+
+        &::before {
+          width: 1.3rem;
+          height: 1.8rem;
+        }
+      }
+    }
+
+    > .mobile-only:has(> .spacer) {
+      display: none;
+    }
+
+    > .flex-component {
+      flex: 0 1 auto;
+    }
+
+    > .languages {
+      flex-basis: 100%;
+      order: 1;
+    }
+  }
+}
