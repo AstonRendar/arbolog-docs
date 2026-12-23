@@ -55,7 +55,7 @@ At the bottom of the sidebar:
 - **local only**: the vault has no remote, so syncs only commit on this device.
 - **Not versioned**: the vault is not a Git repository yet.
 - **Save to GitHub**, in both cases: see [[Vaults#Save a vault to GitHub]].
-- **⎇ branch**: the current branch. Click it to [[Branches|switch branch]].
+- **The branch name**, such as *main*: the current branch. Click it to [[Branches|switch branch]].
 - **Syncing…** while a sync runs.
 
 ## What Arbolog never does

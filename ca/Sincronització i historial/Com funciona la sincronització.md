@@ -59,7 +59,7 @@ A la part de baix de la barra lateral:
   aquest dispositiu.
 - **Sense versionar**: la caixa encara no és un repositori Git.
 - **Desar a GitHub**, en tots dos casos: consulta [[Caixes#Desar una caixa a GitHub]].
-- **⎇ branca**: la branca actual. Fes-hi clic per [[Branques|canviar de branca]].
+- **El nom de la branca**, per exemple *main*: la branca actual. Fes-hi clic per [[Branques|canviar de branca]].
 - **Sincronitzant…** mentre dura una sincronització.
 
 ## Què no fa mai Arbolog

@@ -13,7 +13,7 @@ potser és en una de més antiga.
 
 ## Canviar de branca
 
-Fes clic al nom de la branca (**⎇ main**) a la part de baix de la barra lateral, o executa *Tria la
+Fes clic al nom de la branca (**main**) a la part de baix de la barra lateral, o executa *Tria la
 branca* des de la [[Ordres i dreceres|paleta d'ordres]]. La llista mostra les branques locals i
 les remotes, actualitzades des del remot quan s'hi pot accedir. Tria'n una, o escriu un nom per
 filtrar.
