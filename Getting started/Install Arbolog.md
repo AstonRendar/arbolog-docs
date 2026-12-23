@@ -28,8 +28,7 @@ The installers are not signed yet, so each system asks for confirmation the firs
 Arbolog is one codebase built with [Tauri](https://tauri.app). macOS, Linux and Android are
 the main platforms. Windows builds are available but less tested, and iOS is planned.
 
-To check which version you have, look at the app's *About* window (on macOS, in the
-*Arbolog* menu).
+To check which version you have, open [[Settings]] (⚙): it is at the bottom.
 
 ## Updating
 
