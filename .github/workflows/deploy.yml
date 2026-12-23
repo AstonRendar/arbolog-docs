@@ -15,28 +15,66 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # One site per language, so each has its own search, file tree and graph.
   build:
     runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        include:
+          - language: en
+            directory: .
+            address: ""
+            locale: en-GB
+            title: Arbolog documentation
+            home: Home
+            website: Arbolog website
+            download: Download
+            source: Source code
+            report: Report an issue
+          - language: es
+            directory: es
+            address: /es
+            locale: es-ES
+            title: Documentación de Arbolog
+            home: Inicio
+            website: Web de Arbolog
+            download: Descargar
+            source: Código fuente
+            report: Informar de un problema
+          - language: ca
+            directory: ca
+            address: /ca
+            locale: ca-ES
+            title: Documentació d'Arbolog
+            home: Inici
+            website: Web d'Arbolog
+            download: Descarregar
+            source: Codi font
+            report: Informar d'un problema
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
       - uses: quartz-community/action@v1
+        id: quartz
         with:
           quartz-version: 5.5.0
-          directory: .
+          directory: ${{ matrix.directory }}
+          upload-pages-artifact: "false"
           configuration: |
             extends: default
             configuration:
-              pageTitle: Arbolog documentation
+              pageTitle: ${{ matrix.title }}
               enablePopovers: true
               analytics: null
-              locale: en-GB
-              baseUrl: astonrendar.github.io/arbolog-docs
+              locale: ${{ matrix.locale }}
+              baseUrl: astonrendar.github.io/arbolog-docs${{ matrix.address }}
               ignorePatterns:
                 - .obsidian
                 - .trash
                 - quartz
+                - es
+                - ca
               theme:
                 colors:
                   lightMode:
@@ -60,18 +98,54 @@ jobs:
                     highlight: "rgba(86, 197, 149, 0.12)"
                     textHighlight: "#b3aa0288"
             plugins:
+              - source: "@quartz-community/obsidian-flavored-markdown"
+                options:
+                  strictLineBreaks: true
+              - source: "@quartz-community/breadcrumbs"
+                options:
+                  rootName: ${{ matrix.home }}
+              # Its title is always in English.
+              - source: "@quartz-community/note-properties"
+                options:
+                  hidePropertiesView: ${{ matrix.language != 'en' }}
               - source: "@quartz-community/footer"
                 options:
                   links:
                     GitHub: null
                     Discord Community: null
-                    Arbolog website: https://astonrendar.github.io/arbolog/
-                    Download: https://github.com/AstonRendar/arbolog/releases/latest
-                    Source code: https://github.com/AstonRendar/arbolog
-                    Report an issue: https://github.com/AstonRendar/arbolog/issues
+                    ${{ matrix.website }}: https://astonrendar.github.io/arbolog${{ matrix.address }}/
+                    ${{ matrix.download }}: https://github.com/AstonRendar/arbolog/releases/latest
+                    ${{ matrix.source }}: https://github.com/AstonRendar/arbolog
+                    ${{ matrix.report }}: https://github.com/AstonRendar/arbolog/issues
+      - uses: actions/upload-artifact@v4
+        with:
+          name: site-${{ matrix.language }}
+          path: ${{ steps.quartz.outputs.output }}
+
+  join:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: site-en
+          path: ${{ runner.temp }}/site
+      - uses: actions/download-artifact@v4
+        with:
+          name: site-es
+          path: ${{ runner.temp }}/site/es
+      - uses: actions/download-artifact@v4
+        with:
+          name: site-ca
+          path: ${{ runner.temp }}/site/ca
+      - run: node .github/scripts/link-languages.mjs . "$RUNNER_TEMP/site"
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ runner.temp }}/site
 
   deploy:
-    needs: build
+    needs: join
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
