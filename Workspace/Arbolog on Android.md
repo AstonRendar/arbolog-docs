@@ -25,6 +25,7 @@ use on your computer.
 
 - The ☰ button shows the sidebar: file tree, search and sync status. Tap outside it to
   close it.
+- The **+** button next to the tabs opens a note in a new tab ([[Tabs, panes and windows]]).
 - The button at the end of the tabs shows the side panel: [[Properties]], backlinks, outline,
   history… Tap outside it to close it.
 - The vault name at the top opens **My vaults**.
