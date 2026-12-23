@@ -36,6 +36,10 @@ To check which version you have, look at the app's *About* window (on macOS, in 
 Download and install the new release over the old one. Your vaults, settings and sign-in
 are kept: they live outside the app.
 
+On Android, version 0.9.0 and earlier cannot be updated that way. Synchronise your vaults,
+uninstall Arbolog, which deletes the vaults kept in the phone, install the new version and
+clone them again. From then on, each version installs over the previous one.
+
 ## Building from source
 
 You need Node 20 or later, stable Rust ([rustup](https://rustup.rs)) and the
