@@ -52,13 +52,13 @@ Si vas instal·lar l'aplicació abans que pogués crear repositoris, GitHub et d
 el permís nou: obre *GitHub → Settings → Applications → Installed GitHub Apps → Arbolog Notes
 Sync* i revisa la sol·licitud.
 
-Els seus testimonis caduquen al cap d'unes hores, i Arbolog els renova en segon pla. Es guarden
+Els seus tokens caduquen al cap d'unes hores, i Arbolog els renova en segon pla. Es guarden
 al magatzem de credencials del sistema (el Clauer a macOS, el Secret Service a Linux,
 l'Administrador de credencials a Windows, el Keystore a Android), mai a la caixa.
 
 ## Tancar la sessió
 
-A [[Ajustos]], tria **Tanca la sessió**. Arbolog oblida els testimonis en aquest dispositiu. Per
+A [[Ajustos]], tria **Tanca la sessió**. Arbolog oblida els tokens en aquest dispositiu. Per
 revocar l'accés a tots els dispositius, desinstal·la o revoca *Arbolog Notes Sync* a la
 configuració de GitHub.
 
@@ -67,5 +67,5 @@ elimina la sessió i et demana que la tornis a iniciar a la sincronització seg�
 
 ## Sense la GitHub App
 
-També pots enganxar un testimoni d'accés personal, o fer servir un servidor que no sigui GitHub:
-consulta [[Altres servidors Git i testimonis]].
+També pots enganxar un token d'accés personal, o fer servir un servidor que no sigui GitHub:
+consulta [[Altres servidors Git i tokens]].

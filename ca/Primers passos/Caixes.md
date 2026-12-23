@@ -32,8 +32,8 @@ començar en un dispositiu nou.
 Clonar pot trigar una mica, segons la mida del repositori. Quan acaba, la caixa s'obre i se
 sincronitza cada pocs minuts ([[Com funciona la sincronització]]).
 
-Un repositori privat en un servidor que no sigui GitHub necessita un testimoni: consulta
-[[Altres servidors Git i testimonis]].
+Un repositori privat en un servidor que no sigui GitHub necessita un token: consulta
+[[Altres servidors Git i tokens]].
 
 ## Obrir una carpeta
 

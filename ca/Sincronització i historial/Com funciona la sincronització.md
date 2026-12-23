@@ -71,9 +71,9 @@ A la part de baix de la barra lateral:
 
 ## Errors
 
-- Els errors d'**autenticació** (sense testimoni, testimoni rebutjat) aturen la sincronització de
-  seguida: torna a iniciar la sessió o corregeix el testimoni
-  ([[Iniciar la sessió amb GitHub]], [[Altres servidors Git i testimonis]]).
+- Els errors d'**autenticació** (sense token, token rebutjat) aturen la sincronització de
+  seguida: torna a iniciar la sessió o corregeix el token
+  ([[Iniciar la sessió amb GitHub]], [[Altres servidors Git i tokens]]).
 - Els errors de **xarxa** només fan fallar aquella sincronització. Arbolog ho torna a provar a
   l'interval següent, i mentrestant els teus canvis estan segurs al disc i en commits locals.
 

@@ -8,7 +8,7 @@ aliases: [Errors, Preguntes freqüents, Problemes]
 
 | Missatge | Què cal fer |
 |---|---|
-| *El repositori necessita un testimoni. Afegeix-lo a Ajustos.* | [[Iniciar la sessió amb GitHub]], o enganxa un testimoni ([[Altres servidors Git i testimonis]]). |
+| *El repositori necessita un token. Afegeix-lo a Ajustos.* | [[Iniciar la sessió amb GitHub]], o enganxa un token ([[Altres servidors Git i tokens]]). |
 | *El repositori no ha deixat entrar Arbolog. …* | Tria **Dona accés a GitHub** i afegeix el repositori a la llista d'*Arbolog Notes Sync*. Si ja hi és, l'accés ha caducat o s'ha revocat: torna a iniciar la sessió ([[Iniciar la sessió amb GitHub#Triar quins repositoris pot fer servir Arbolog]]). |
 | *No es pot accedir al repositori. Revisa la connexió.* | No tens connexió o el servidor no funciona. Els teus canvis estan segurs; Arbolog ho torna a provar a la sincronització següent. |
 | *Un altre dispositiu no ha parat de modificar el repositori. Torna-ho a provar.* | Diversos dispositius han pujat canvis alhora. Torna a triar **Sincronitzar**. |
