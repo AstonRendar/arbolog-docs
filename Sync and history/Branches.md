@@ -12,7 +12,7 @@ be on an older one.
 
 ## Switch branch
 
-Click the branch name (**⎇ main**) at the bottom of the sidebar, or run *Choose branch*
+Click the branch name (**main**) at the bottom of the sidebar, or run *Choose branch*
 from the [[Command palette and hotkeys|command palette]]. The list shows the local and
 remote branches, refreshed from the remote when it can be reached. Pick one, or type a
 name to filter.

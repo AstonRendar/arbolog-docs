@@ -60,7 +60,7 @@ Al pie de la barra lateral:
 - **Sin versionar**: la bóveda todavía no es un repositorio Git.
 - **Guardar en GitHub**, en los dos casos anteriores: consulta
   [[Bóvedas#Guardar una bóveda en GitHub]].
-- **⎇ rama**: la rama actual. Haz clic en ella para [[Ramas|cambiar de rama]].
+- **El nombre de la rama**, por ejemplo *main*: la rama actual. Haz clic en él para [[Ramas|cambiar de rama]].
 - **Sincronizando…** mientras se está sincronizando.
 
 ## Lo que Arbolog no hace nunca

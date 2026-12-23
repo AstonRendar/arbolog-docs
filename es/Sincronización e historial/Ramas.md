@@ -13,7 +13,7 @@ sea una más antigua.
 
 ## Cambiar de rama
 
-Haz clic en el nombre de la rama (**⎇ main**) al pie de la barra lateral, o ejecuta *Elegir rama* desde la
+Haz clic en el nombre de la rama (**main**) al pie de la barra lateral, o ejecuta *Elegir rama* desde la
 [[Paleta de comandos y atajos|paleta de comandos]]. La lista muestra las ramas locales y remotas,
 actualizadas desde el remoto cuando se puede acceder a él. Elige una, o escribe un nombre para filtrar.
 
