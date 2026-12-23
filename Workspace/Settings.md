@@ -5,6 +5,7 @@ aliases: [Preferences, Appearance, Theme, Language, CSS snippets]
 
 Open **Settings** with the ⚙ button at the top of the sidebar, or from the
 [[Command palette and hotkeys|command palette]]. Choose **Save** to apply the changes.
+The last line, below the buttons, is the version of Arbolog you have.
 
 Some settings belong to the app on this device; others belong to the vault and are stored
 in its `.obsidian/` folder, so they follow the vault to every device and to Obsidian.
