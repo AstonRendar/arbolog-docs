@@ -11,8 +11,9 @@ sees your GitHub password.
 
 1. The first time you open Arbolog, choose **Connect with GitHub**. Later, choose **Sign in with
    GitHub** in [[Settings]] (the ⚙ button in the sidebar) or on the **Clone repository** screen.
-2. Arbolog shows a short code. Choose **Copy code**, then **Open GitHub**.
-3. On GitHub, paste the code and authorise *Arbolog Notes Sync*.
+2. Arbolog shows a short code. Choose **Copy code and open GitHub**.
+3. On GitHub, paste the code and authorise *Arbolog Notes Sync*. On a phone, press and hold
+   the first box and choose *Paste*: the keyboard's suggestion only fills in the first character.
 4. Back in Arbolog, the sign-in completes on its own. Settings now says **Signed in with GitHub**.
 
 If you take too long, the code expires: start again. If you cancel on GitHub, Arbolog says the
