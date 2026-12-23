@@ -24,7 +24,7 @@ in its `.obsidian/` folder, so they follow the vault to every device and to Obsi
 
 With a vault open:
 
-- **Properties in document**: *Visible*, *Hidden* or *Source* ([[Properties]]).
+- **Properties in document**: *Hidden* or *Source* ([[Properties]]).
 - **Spellcheck**, **Vim key bindings** and **Live preview** ([[The editor]]).
 - **Hotkeys** ([[Command palette and hotkeys]]).
 - **Files and links**: where new notes and attachments go, link format, excluded files and

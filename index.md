@@ -33,7 +33,7 @@ This documentation is itself an Arbolog vault: you can clone
 - [[Markdown syntax]]: formatting, tasks, tables, callouts, maths, diagrams, footnotes.
 - [[Links and embeds]]: wikilinks, Markdown links, headings, aliases and embeds.
 - [[Images, media and attachments]]: paste images, embed audio, video and PDFs, record audio.
-- [[Properties]]: typed metadata at the top of a note.
+- [[Properties]]: typed metadata of a note.
 - [[Templates]]: reusable note skeletons.
 - [[Daily notes and unique notes]]: one note per day, or one per minute.
 

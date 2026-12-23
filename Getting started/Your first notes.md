@@ -7,8 +7,8 @@ title: Your first notes
 - **Sidebar** (left): the vault name, buttons for search, today's note, new note, new
   folder and settings, the file tree, and the sync status at the bottom.
 - **Main area**: the notes you have open, in [[Tabs, panes and windows|tabs and panes]].
-- **Side panel** (right): information about the open note: backlinks, outgoing links,
-  local graph, outline, footnotes, tags, bookmarks, properties and history.
+- **Side panel** (right): information about the open note: properties, backlinks,
+  outgoing links, local graph, outline, footnotes, tags, bookmarks and history.
 
 On a phone the sidebar slides in from the ☰ button: see [[Arbolog on Android]].
 

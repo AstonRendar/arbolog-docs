@@ -82,5 +82,5 @@ Both settings are stored in the vault's `.obsidian/app.json`, so Obsidian and Ar
 
 ## Properties
 
-The YAML block at the top of a note is shown as a [[Properties]] editor, hidden or left as
-text, depending on *Properties in document* in [[Settings]].
+The YAML block at the top of a note is edited in the side panel ([[Properties]]). It can also
+be left as text in the note, depending on *Properties in document* in [[Settings]].
