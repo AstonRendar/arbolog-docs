@@ -52,7 +52,7 @@ sincronitzat l'eliminació ([[Historial de la nota]]).
 
 *Ubicació predeterminada de les notes noves*:
 
-- **Carpeta de la volta**: l'arrel de la caixa.
+- **Carpeta de la caixa**: l'arrel de la caixa.
 - **Mateixa carpeta que el fitxer actual**: al costat de la nota on ets.
 - **A la carpeta indicada a sota**: la carpeta que escriguis a *Carpeta de les notes noves*.
 
@@ -68,7 +68,7 @@ Com escriu Arbolog els enllaços que insereix (compleció automàtica, adjunts,
 - **Camí més curt quan sigui possible**: només el nom, `[[Pla]]`, si no és que un altre fitxer té
   el mateix nom.
 - **Camí relatiu al fitxer**: `[[../Projectes/Pla]]`.
-- **Camí absolut a la volta**: `[[Projectes/Pla]]`.
+- **Camí absolut a la caixa**: `[[Projectes/Pla]]`.
 
 Amb **Fes servir `[[Wikilinks]]`** activat: enllaços com `[[Pla]]`. Desactivat: enllaços Markdown
 com `[Pla](Projectes/Pla.md)`.

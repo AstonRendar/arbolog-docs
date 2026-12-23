@@ -19,8 +19,8 @@ seva carpeta `.obsidian/`, així que segueixen la caixa a tots els dispositius i
   ([[Com funciona la sincronització#Automàticament o a mà]]).
 - **Sincronitzar cada (minuts, 0 = mai)**: l'interval de sincronització automàtica, 5 per defecte
   ([[Com funciona la sincronització]]).
-- **GitHub**: [[Iniciar la sessió amb GitHub]], tancar la sessió o enganxar un testimoni
-  ([[Altres servidors Git i testimonis]]).
+- **GitHub**: [[Iniciar la sessió amb GitHub]], tancar la sessió o enganxar un token
+  ([[Altres servidors Git i tokens]]).
 
 ## Ajustos de la caixa
 

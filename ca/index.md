@@ -27,7 +27,7 @@ Aquesta documentació és també una caixa d'Arbolog: pots clonar
 - [[Historial de la nota]]: consulta i restaura versions anteriors, i recupera canvis sense
   sincronitzar.
 - [[Branques]]: treballa en una altra branca del repositori.
-- [[Altres servidors Git i testimonis]]: GitLab, Gitea, el teu propi servidor o un testimoni
+- [[Altres servidors Git i tokens]]: GitLab, Gitea, el teu propi servidor o un token
   personal.
 
 ## Escriure
