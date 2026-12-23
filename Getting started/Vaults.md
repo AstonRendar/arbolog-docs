@@ -21,8 +21,11 @@ start on a new device.
 2. If you are [[Sign in with GitHub|signed in with GitHub]], pick one of your repositories
    from the list. Otherwise type its HTTPS address, such as
    `https://github.com/me/notes.git`.
-3. On desktop, choose **Choose folder and clone** and pick the folder that will hold the
-   vault. On Android the vault is kept inside the app ([[Arbolog on Android]]).
+3. On desktop, choose **Choose folder and clone**; on Android, **Clone**.
+4. If the repository has several branches, pick the one you work on. The default branch
+   comes first, but it may not be the one with your latest notes ([[Branches]]).
+5. On desktop, pick the folder that will hold the vault. On Android the vault is kept
+   inside the app ([[Arbolog on Android]]).
 
 Cloning can take a moment, depending on the size of the repository. Once it finishes, the
 vault opens and synchronises every few minutes ([[How sync works]]).
