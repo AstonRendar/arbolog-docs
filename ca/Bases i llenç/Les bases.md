@@ -43,8 +43,8 @@ sempre conserva almenys una vista).
 - **Agrupa per**: una propietat i una direcció. Les files es mostren en grups, un per valor. Un
   **Tauler** ho necessita.
 - **Filtres**: condicions sobre les propietats, que han de complir **totes les condicions** o
-  **qualsevol condició**. Els filtres niats (grups de *and*, *or* i *not*) es mostren, però s'han
-  d'editar al fitxer `.base`.
+  **qualsevol condició**. Els filtres niats (grups de *and*, *or* i *not*) no es poden canviar
+  aquí: fes servir **Edita el fitxer**, més avall.
 - **Límit de resultats**: mostra com a màxim aquest nombre de files.
 
 Tria **Desa** per escriure els canvis al fitxer `.base`.
@@ -114,6 +114,13 @@ exemple, les notes que enllacen amb la nota on és: `file.hasLink(this.file)`.
 Una base és YAML. Arbolog conserva totes les claus que no gestiona, així que no es perd mai res del
 que hagis configurat a Obsidian.
 
+**Edita el fitxer** obre aquest text a Arbolog, per al que **Configura la vista** no cobreix: fórmules,
+filtres de tota la base, filtres niats o resums. Es desa mentre escrius, com una nota, i **Mostra els
+resultats** torna a la vista.
+
+Una base amb un error també es pot editar. En lloc dels resultats diu què falla; tria **Edita el
+fitxer** per corregir-ho. El missatge es queda damunt del text fins que la base és vàlida.
+
 ```yaml
 filters:
   and:
@@ -147,5 +154,8 @@ views:
 - **`views`**: de cada vista, el tipus `type` (`table`, `cards`, `list`, o `kanban` per a un
   tauler), el nom `name`, l'ordre de les columnes `order`, i `sort`, `groupBy`, `limit`, `filters`
   i `summaries`. Les targetes també admeten `image`, `imageFit`, `imageAspectRatio` i `cardSize`.
+
+A `order`, `sort`, `groupBy` i `image`, escriu el nom de la propietat o la fórmula tal com és, encara
+que tingui espais: `data de lliurament` o `formula.dies que falten`.
 
 Consulta [[Fórmules i filtres de les bases]] per al llenguatge d'expressions.

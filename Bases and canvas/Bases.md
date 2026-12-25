@@ -42,8 +42,8 @@ The number of results is shown next to the views. **New view** adds one;
 - **Group by**: a property and a direction. Rows are shown in groups, one per value.
   A **Board** needs it.
 - **Filters**: conditions on properties, matching **all conditions** or **any
-  condition**. Nested filters (groups of *and*, *or* and *not*) are shown but must be
-  edited in the `.base` file.
+  condition**. Nested filters (groups of *and*, *or* and *not*) cannot be changed here:
+  use **Edit file**, below.
 - **Result limit**: show at most this many rows.
 
 Choose **Save** to write the changes to the `.base` file.
@@ -112,6 +112,13 @@ link to the note it is in: `file.hasLink(this.file)`.
 A base is YAML. Arbolog keeps every key it does not manage, so settings made in Obsidian are
 never lost.
 
+**Edit file** opens that text in Arbolog, for what **Configure view** does not cover: formulas,
+filters of the whole base, nested filters or summaries. It is saved as you type, like a note, and
+**Show results** goes back to the view.
+
+A base with an error can be edited too. Instead of the results it says what is wrong; choose
+**Edit file** to correct it. The message stays above the text until the base is valid.
+
 ```yaml
 filters:
   and:
@@ -144,5 +151,8 @@ views:
 - **`views`**: each view's `type` (`table`, `cards`, `list`, or `kanban` for a board),
   `name`, column `order`, `sort`, `groupBy`, `limit`, `filters` and `summaries`. Cards also
   take `image`, `imageFit`, `imageAspectRatio` and `cardSize`.
+
+In `order`, `sort`, `groupBy` and `image`, write the name of a property or formula as it is, even
+with spaces: `due date` or `formula.days left`.
 
 See [[Base formulas and filters]] for the expression language.

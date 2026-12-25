@@ -18,7 +18,7 @@ aliases: [Errors, FAQ, Problems]
 | *The sign-in code expired. Start again.* | Choose **Sign in with GitHub** again and enter the new code sooner. |
 | *GitHub sign-in was cancelled.* | Authorisation was refused on GitHub. Start again and choose *Authorize*. |
 | *The vault folder no longer exists.* | The folder was moved or deleted. Open it from its new place, or clone it again. |
-| *This base is not valid: …* | The `.base` file has a YAML or expression error; the message says where ([[Base formulas and filters]]). |
+| *This base is not valid: …* | The `.base` file has a YAML or expression error; the message says where. Choose **Edit file** to correct it ([[Bases]], [[Base formulas and filters]]). |
 | *The properties block is not valid YAML; edit it as text.* | Fix the YAML at the top of the note, for example a missing space after `:` or an unclosed quote. |
 
 ## Questions

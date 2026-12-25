@@ -19,7 +19,7 @@ aliases: [Errors, Preguntes freqüents, Problemes]
 | *El codi d’inici de sessió ha caducat. Torna a començar.* | Torna a triar **Inicia la sessió amb GitHub** i introdueix el codi nou més aviat. |
 | *S’ha cancel·lat l’inici de sessió a GitHub.* | L'autorització s'ha rebutjat a GitHub. Torna a començar i tria *Authorize*. |
 | *La carpeta de la caixa ja no existeix.* | La carpeta s'ha mogut o eliminat. Obre-la des del lloc nou, o torna a clonar-la. |
-| *Aquesta base no és vàlida: …* | El fitxer `.base` té un error de YAML o en una expressió; el missatge diu on ([[Fórmules i filtres de les bases]]). |
+| *Aquesta base no és vàlida: …* | El fitxer `.base` té un error de YAML o en una expressió; el missatge diu on. Tria **Edita el fitxer** per corregir-ho ([[Les bases]], [[Fórmules i filtres de les bases]]). |
 | *El bloc de propietats no és YAML vàlid; edita’l com a text.* | Corregeix el YAML del començament de la nota, per exemple un espai que falta després de `:` o unes cometes sense tancar. |
 
 ## Preguntes
