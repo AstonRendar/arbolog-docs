@@ -32,7 +32,7 @@ Arbolog es un único código hecho con [Tauri](https://tauri.app). macOS, Linux 
 plataformas principales. Hay versiones para Windows, aunque están menos probadas, e iOS está
 previsto.
 
-Para saber qué versión tienes, abre los [[Ajustes]] (⚙): está al final.
+Para saber qué versión tienes, abre los [[Ajustes]] (⚙): está en **General**.
 
 ## Actualizar
 

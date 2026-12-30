@@ -13,10 +13,21 @@ Notes are plain Markdown. The editor shows them in one of three ways:
 - **Preview**: the rendered note, read-only. Switch between **Edit** and **Preview** with
   the buttons at the top of the note.
 
-The word and character count of the note is shown at the bottom.
+On a computer, the word and character count of the note is shown at the top.
 
 Arbolog saves automatically 600 ms after you stop typing. There is no save button;
 `Cmd/Ctrl+S` synchronises instead ([[How sync works]]).
+
+## Formatting
+
+While you edit, the toolbar above the note has headings, **Bold**, **Italic**, **Strikethrough**,
+**Highlight**, **Inline code**, **Insert link**, lists, tasks, quotes, tables, images, templates
+and audio recording. On a phone, slide it sideways to see the rest.
+
+- Select text and choose a format; choose it again to take it away.
+- With nothing selected, a format applies to the word at the cursor.
+- The same formats are in the right-click menu and the command palette, and the common ones have
+  hotkeys: `Cmd/Ctrl+B`, `Cmd/Ctrl+I`, `Cmd/Ctrl+K`… ([[Keyboard shortcuts#Editor]]).
 
 ## Commands inside a note
 
@@ -24,8 +35,8 @@ Type `/` at the start of a word to open the list of commands and pick one: inser
 template, an image, a table, start a recording… It is the same list as the
 [[Command palette and hotkeys|command palette]]. The `/` is removed when the command runs.
 
-Right-click in a note for **Cut**, **Copy**, **Paste**, **Insert image**
-and **Insert template**. On an image, the menu also opens, renames, deletes or reveals it,
+Right-click in a note for **Cut**, **Copy** and **Paste**, and for the **Format**, **Paragraph**
+and **Insert** menus. On an image, the menu also opens, renames, deletes or reveals it,
 or copies its link.
 
 ## Find and replace
@@ -58,10 +69,25 @@ See [[Links and embeds]].
 
 ## Tables
 
-Run *Insert table* to start one. Inside a table, `Tab` and `Shift+Tab` move between cells
-and tidy the table's columns; `Tab` in the last cell adds a row. With the cursor in a table, the command palette has
-commands to add a row or column after the current one, delete them, and align a column
-left, centre or right. See [[Markdown syntax#Tables]].
+Choose **Insert table** in the toolbar, or run it from the palette, to start one. In live preview
+a table is a grid you write in cell by cell, with the same formats, links and suggestions as the
+rest of the note.
+
+- `Tab` goes to the next cell and `Enter` to the one below; at the end of the table they add a
+  row. `Shift+Enter` starts a new line inside the cell.
+- The arrow keys move through the cells and out of the table.
+- Point at the table and choose **+** on its edges to add a row or a column.
+- The bar beside a row, or above a column, **drags** it to another place. **Click** the bar for its
+  menu: add, move, duplicate or delete; for a column, also sort by it and align it.
+- The same actions are in **Row** and **Column** when you right-click a cell, together with
+  **Delete table**, and in the [[Command palette and hotkeys|command palette]].
+- **Paste cells** copied from a spreadsheet: in a table they fill it from the cell you are in;
+  outside one they make a new table.
+
+The note keeps the table as plain Markdown, with its columns aligned, so it has no merged cells,
+colours or column widths. In source mode tables are text, and `Tab` and `Shift+Tab` move between
+cells and tidy the columns. Vim key bindings do not work inside a cell. See
+[[Markdown syntax#Tables]].
 
 ## Folding
 

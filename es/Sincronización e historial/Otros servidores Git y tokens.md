@@ -13,7 +13,7 @@ Forgejo o tu propio servidor.
 1. Crea en tu servidor un token con permiso de lectura y escritura sobre el contenido del repositorio. En
    GitHub basta con un *fine-grained personal access token* limitado al repositorio de tus notas, con
    *Contents: Read and write*.
-2. En los [[Ajustes]], pégalo en **O pega un token de GitHub** y elige **Guardar**.
+2. En [[Ajustes]] → **GitHub**, pégalo en **O pega un token de GitHub** y elige **Guardar token**.
 
 Arbolog comprueba el token y lo guarda en el almacén de credenciales del sistema. A partir de ahí, los
 ajustes indican que hay un token guardado: escribe otro para sustituirlo, o elige **Eliminar token** para

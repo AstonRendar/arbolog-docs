@@ -15,6 +15,14 @@ a [[Ordres i dreceres#Dreceres|Ajustos → Dreceres de teclat]].
 | `Mod+P` | Paleta d'ordres |
 | `Mod+Maj+F` | Cercar a totes les notes |
 | `Mod+S` | Sincronitzar ara |
+| `Mod+N` / `Mod+Maj+N` | Nota nova / carpeta nova |
+| `Mod+Maj+D` | La nota d'avui |
+| `Mod+G` | Vista de graf |
+| `Mod+Maj+O` | Les meves caixes |
+| `Mod+Maj+B` | Triar la branca |
+| `Mod+Maj+S` | Posar nom a aquesta versió |
+| `Mod+Maj+P` | Exportar a PDF |
+| `Mod+,` | Ajustos |
 | `Mod+W` | Tancar la pestanya actual |
 | `Ctrl+Tab` / `Ctrl+Maj+Tab` | Pestanya següent / anterior |
 
@@ -26,11 +34,30 @@ a [[Ordres i dreceres#Dreceres|Ajustos → Dreceres de teclat]].
 | `Mod+Alt+F` | Cercar i substituir |
 | `Mod+Alt+G` | Anar a una línia |
 | `Mod+L` | Marcar o desmarcar la tasca |
+| `Mod+B` / `Mod+I` | Negreta / cursiva |
+| `Mod+Maj+X` / `Mod+Maj+H` / `Mod+Maj+C` | Ratllat / ressaltat / codi |
+| `Mod+K` | Inserir un enllaç |
+| `Mod+Alt+1` … `Mod+Alt+6` / `Mod+Alt+0` | Títol 1 a 6 / text normal |
+| `Mod+Maj+7` / `Mod+Maj+8` / `Mod+Maj+9` | Llista numerada / llista amb pics / citació |
+| `Mod+Alt+T` / `Mod+Alt+I` | Inserir una plantilla / una imatge |
+| `Mod+Maj+R` | Començar o aturar l'enregistrament d'àudio |
+| `Mod+E` | Canviar entre editar i vista prèvia |
+| `Mod+Maj+E` | Alternar la vista en viu i el mode font |
 | `Mod+Z` / `Mod+Maj+Z` | Desfer / refer |
-| `Tab` / `Maj+Tab` | Augmentar / reduir el sagnat; cel·la següent / anterior en una taula |
+| `Tab` / `Maj+Tab` | Augmentar / reduir el sagnat |
 | `/` | Ordres al costat del cursor |
 | `[[` / `![[` | Enllaçar una nota / incrustar un fitxer |
 | `#` | Suggeriments d'etiquetes |
+
+## Taules
+
+| Drecera | Acció |
+|---|---|
+| `Tab` / `Maj+Tab` | Cel·la següent / anterior |
+| `Retorn` | La cel·la de sota |
+| `Maj+Retorn` | Línia nova dins de la cel·la |
+| Fletxes | Moure's per les cel·les i sortir de la taula |
+| `Escape` | Sortir de la taula |
 
 ## Ratolí
 

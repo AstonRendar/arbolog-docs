@@ -60,9 +60,9 @@ Click a checkbox to tick it, or press `Cmd/Ctrl+L` on the line.
 | Rent |    900 |
 ```
 
-The colons set each column's alignment. The *Insert table* command creates one, and the
-table commands of the [[Command palette and hotkeys|command palette]] add, delete and
-align rows and columns.
+The colons set each column's alignment. Inside a cell, `<br>` breaks the line and `\|` is a `|`
+that does not end the cell. In live preview you do not need to write any of this: tables are
+edited as a grid ([[The editor#Tables]]).
 
 ## Callouts
 

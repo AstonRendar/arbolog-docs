@@ -14,10 +14,21 @@ Las notas son Markdown puro. El editor las muestra de una de estas tres formas:
 - **Vista previa**: la nota ya compuesta, solo para leer. Cambia entre **Editar** y **Vista previa** con
   los botones de la parte superior de la nota.
 
-Al final se muestra el número de palabras y de caracteres de la nota.
+En un ordenador, arriba se muestra el número de palabras y de caracteres de la nota.
 
 Arbolog guarda automáticamente 600 ms después de que dejes de teclear. No hay botón de guardar;
 `Cmd/Ctrl+S` sincroniza ([[Cómo funciona la sincronización]]).
+
+## Formato
+
+Mientras editas, la barra que hay sobre la nota tiene títulos, **Negrita**, **Cursiva**, **Tachado**, **Resaltado**,
+**Código**, **Insertar enlace**, listas, tareas, citas, tablas, imágenes, plantillas y grabación de audio. En un
+móvil, deslízala hacia los lados para ver el resto.
+
+- Selecciona texto y elige un formato; elígelo otra vez para quitarlo.
+- Sin nada seleccionado, el formato se aplica a la palabra en la que está el cursor.
+- Los mismos formatos están en el menú del clic derecho y en la paleta de comandos, y los más habituales tienen
+  atajo: `Cmd/Ctrl+B`, `Cmd/Ctrl+I`, `Cmd/Ctrl+K`… ([[Atajos de teclado#Editor]]).
 
 ## Comandos dentro de una nota
 
@@ -25,8 +36,8 @@ Escribe `/` al principio de una palabra para abrir la lista de comandos y elige 
 plantilla, una imagen o una tabla, empezar a grabar… Es la misma lista que la de la
 [[Paleta de comandos y atajos|paleta de comandos]]. La `/` desaparece al ejecutar el comando.
 
-Haz clic derecho en una nota para **Cortar**, **Copiar**, **Pegar**, **Insertar imagen** e **Insertar
-plantilla**. Sobre una imagen, el menú también permite abrirla, renombrarla, eliminarla, mostrarla en el
+Haz clic derecho en una nota para **Cortar**, **Copiar** y **Pegar**, y para los menús **Formato**, **Párrafo** e
+**Insertar**. Sobre una imagen, el menú también permite abrirla, renombrarla, eliminarla, mostrarla en el
 árbol o copiar su enlace.
 
 ## Buscar y reemplazar
@@ -60,10 +71,24 @@ Consulta [[Enlaces e incrustaciones]].
 
 ## Tablas
 
-Ejecuta *Insertar tabla* para empezar una. Dentro de una tabla, `Tab` y `Shift+Tab` pasan de una celda a
-otra y ordenan las columnas; `Tab` en la última celda añade una fila. Con el cursor en una tabla, la paleta
-de comandos tiene comandos para añadir una fila o una columna después de la actual, eliminarlas y alinear
-una columna a la izquierda, al centro o a la derecha. Consulta [[Sintaxis de Markdown#Tablas]].
+Elige **Insertar tabla** en la barra, o ejecútalo desde la paleta, para empezar una. En la vista en vivo una tabla
+es una cuadrícula en la que escribes celda a celda, con los mismos formatos, enlaces y sugerencias que en el resto
+de la nota.
+
+- `Tab` pasa a la celda siguiente e Intro a la de debajo; al final de la tabla añaden una fila. `Shift+Intro`
+  empieza una línea nueva dentro de la celda.
+- Las flechas se mueven por las celdas y salen de la tabla.
+- Apunta a la tabla y elige el **+** de sus bordes para añadir una fila o una columna.
+- La barra que hay junto a una fila, o encima de una columna, la **arrastra** a otro sitio. Haz **clic** en la barra
+  para abrir su menú: añadir, mover, duplicar o eliminar y, en una columna, también ordenar por ella y alinearla.
+- Las mismas acciones están en **Fila** y **Columna** al hacer clic derecho en una celda, junto a **Eliminar
+  tabla**, y en la [[Paleta de comandos y atajos|paleta de comandos]].
+- **Pega celdas** copiadas de una hoja de cálculo: en una tabla la rellenan desde la celda en la que estás; fuera
+  de una tabla, crean una nueva.
+
+La nota guarda la tabla como Markdown puro, con las columnas alineadas, así que no hay celdas combinadas, colores ni
+anchos de columna. En el modo fuente las tablas son texto, y `Tab` y `Shift+Tab` pasan de una celda a otra y ordenan
+las columnas. Los atajos de Vim no funcionan dentro de una celda. Consulta [[Sintaxis de Markdown#Tablas]].
 
 ## Plegado
 

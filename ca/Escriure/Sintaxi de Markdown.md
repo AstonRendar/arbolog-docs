@@ -60,9 +60,9 @@ Fes clic a una casella per marcar-la, o prem `Cmd/Ctrl+L` a la línia.
 | Lloguer |    900 |
 ```
 
-Els dos punts defineixen l'alineació de cada columna. L'ordre *Insereix una taula* en crea una, i
-les ordres de taula de la [[Ordres i dreceres|paleta d'ordres]] afegeixen, eliminen i alineen
-files i columnes.
+Els dos punts defineixen l'alineació de cada columna. Dins d'una cel·la, `<br>` canvia de línia i
+`\|` és una `|` que no acaba la cel·la. A la vista en viu no cal escriure res d'això: les taules
+s'editen com una quadrícula ([[Editor de notes#Taules]]).
 
 ## Quadres destacats
 

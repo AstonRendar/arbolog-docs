@@ -60,8 +60,9 @@ Haz clic en una casilla para marcarla, o pulsa `Cmd/Ctrl+L` en la línea.
 | Alquiler |     900 |
 ```
 
-Los dos puntos fijan la alineación de cada columna. El comando *Insertar tabla* crea una, y los comandos de
-tablas de la [[Paleta de comandos y atajos|paleta de comandos]] añaden, eliminan y alinean filas y columnas.
+Los dos puntos fijan la alineación de cada columna. Dentro de una celda, `<br>` cambia de línea y `\|` es una `|` que
+no termina la celda. En la vista en vivo no hace falta escribir nada de esto: las tablas se editan como una cuadrícula
+([[El editor#Tablas]]).
 
 ## Avisos (callouts)
 
