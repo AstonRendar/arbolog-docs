@@ -13,7 +13,7 @@ GitLab, Bitbucket, Gitea, Forgejo o el teu propi servidor.
 1. Crea un token al teu servidor amb accés de lectura i escriptura al contingut del
    repositori. A GitHub n'hi ha prou amb un *fine-grained personal access token* limitat al
    repositori de les notes, amb *Contents: Read and write*.
-2. A [[Ajustos]], enganxa'l a **O enganxa un token de GitHub** i tria **Desar**.
+2. A [[Ajustos]] → **GitHub**, enganxa'l a **O enganxa un token de GitHub** i tria **Desa el token**.
 
 Arbolog comprova el token i el desa al magatzem de credencials del sistema. A partir
 d'aleshores, a Ajustos hi diu que hi ha un token desat: escriu-ne un altre per substituir-lo,

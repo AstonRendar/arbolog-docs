@@ -14,10 +14,21 @@ Les notes són Markdown pur. L'editor les mostra d'una d'aquestes tres maneres:
 - **Previsualització**: la nota ja formatada, només de lectura. Canvia entre **Editar** i
   **Previsualització** amb els botons de la part de dalt de la nota.
 
-A la part de baix es mostra el nombre de paraules i de caràcters de la nota.
+En un ordinador, a la part de dalt es mostra el nombre de paraules i de caràcters de la nota.
 
 Arbolog desa automàticament 600 ms després que deixis d'escriure. No hi ha cap botó per desar; el
 que fa `Cmd/Ctrl+S` és sincronitzar ([[Com funciona la sincronització]]).
+
+## Format
+
+Mentre edites, la barra de sobre de la nota té títols, **Negreta**, **Cursiva**, **Ratllat**,
+**Ressaltat**, **Codi**, **Insereix un enllaç**, llistes, tasques, citacions, taules, imatges,
+plantilles i enregistrament d'àudio. En un mòbil, llisca-la cap als costats per veure la resta.
+
+- Selecciona text i tria un format; torna'l a triar per treure'l.
+- Sense res seleccionat, el format s'aplica a la paraula on hi ha el cursor.
+- Els mateixos formats són al menú del botó dret i a la paleta d'ordres, i els més habituals tenen
+  drecera: `Cmd/Ctrl+B`, `Cmd/Ctrl+I`, `Cmd/Ctrl+K`… ([[Dreceres de teclat#Editor]]).
 
 ## Ordres dins d'una nota
 
@@ -25,8 +36,8 @@ Escriu `/` al començament d'una paraula per obrir la llista d'ordres i triar-ne
 plantilla, una imatge, una taula, començar un enregistrament… És la mateixa llista que la de la
 [[Ordres i dreceres|paleta d'ordres]]. La `/` s'esborra quan s'executa l'ordre.
 
-Fes clic amb el botó dret en una nota per a **Retalla**, **Copia**, **Enganxa**, **Insereix una
-imatge** i **Insereix una plantilla**. En una imatge, el menú també l'obre, en canvia el nom,
+Fes clic amb el botó dret en una nota per a **Retalla**, **Copia** i **Enganxa**, i per als menús
+**Format**, **Paràgraf** i **Insereix**. En una imatge, el menú també l'obre, en canvia el nom,
 l'elimina, la mostra a l'arbre o en copia l'enllaç.
 
 ## Cercar i substituir
@@ -61,11 +72,26 @@ Consulta [[Enllaços i incrustacions]].
 
 ## Taules
 
-Executa *Insereix una taula* per començar-ne una. Dins d'una taula, `Tab` i `Maj+Tab` es mouen
-entre les cel·les i n'endrecen les columnes; `Tab` a l'última cel·la afegeix una fila. Amb el
-cursor en una taula, la paleta d'ordres té ordres per afegir una fila o una columna després de
-l'actual, eliminar-les, i alinear una columna a l'esquerra, al centre o a la dreta. Consulta
-[[Sintaxi de Markdown#Taules]].
+Tria **Insereix una taula** a la barra, o executa-ho des de la paleta, per començar-ne una. A la
+vista en viu una taula és una quadrícula on escrius cel·la a cel·la, amb els mateixos formats,
+enllaços i suggeriments que a la resta de la nota.
+
+- `Tab` passa a la cel·la següent i Retorn a la de sota; al final de la taula afegeixen una fila.
+  `Maj+Retorn` comença una línia nova dins de la cel·la.
+- Les fletxes es mouen per les cel·les i surten de la taula.
+- Assenyala la taula i tria el **+** de les vores per afegir una fila o una columna.
+- La barra del costat d'una fila, o de sobre d'una columna, l'**arrossega** a un altre lloc. Fes
+  **clic** a la barra per obrir-ne el menú: afegir, moure, duplicar o suprimir i, en una columna,
+  també ordenar per ella i alinear-la.
+- Les mateixes accions són a **Fila** i **Columna** quan fas clic amb el botó dret en una cel·la, al
+  costat de **Suprimeix la taula**, i a la [[Ordres i dreceres|paleta d'ordres]].
+- **Enganxa cel·les** copiades d'un full de càlcul: en una taula l'omplen des de la cel·la on ets;
+  fora d'una taula, en creen una de nova.
+
+La nota desa la taula com a Markdown pur, amb les columnes alineades, així que no hi ha cel·les
+combinades, colors ni amplades de columna. Al mode font les taules són text, i `Tab` i `Maj+Tab` es
+mouen entre les cel·les i n'endrecen les columnes. Les dreceres de Vim no funcionen dins d'una
+cel·la. Consulta [[Sintaxi de Markdown#Taules]].
 
 ## Plegar
 

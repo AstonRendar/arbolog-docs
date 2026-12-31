@@ -15,6 +15,14 @@ aliases: [Referencia de atajos]
 | `Mod+P` | Paleta de comandos |
 | `Mod+Shift+F` | Buscar en todas las notas |
 | `Mod+S` | Sincronizar ahora |
+| `Mod+N` / `Mod+Shift+N` | Nueva nota / nueva carpeta |
+| `Mod+Shift+D` | La nota de hoy |
+| `Mod+G` | Vista de grafo |
+| `Mod+Shift+O` | Mis bóvedas |
+| `Mod+Shift+B` | Elegir rama |
+| `Mod+Shift+S` | Poner nombre a esta versión |
+| `Mod+Shift+P` | Exportar a PDF |
+| `Mod+,` | Ajustes |
 | `Mod+W` | Cerrar la pestaña actual |
 | `Ctrl+Tab` / `Ctrl+Shift+Tab` | Pestaña siguiente / anterior |
 
@@ -26,11 +34,30 @@ aliases: [Referencia de atajos]
 | `Mod+Alt+F` | Buscar y reemplazar |
 | `Mod+Alt+G` | Ir a la línea |
 | `Mod+L` | Marcar o desmarcar tarea |
+| `Mod+B` / `Mod+I` | Negrita / cursiva |
+| `Mod+Shift+X` / `Mod+Shift+H` / `Mod+Shift+C` | Tachado / resaltado / código |
+| `Mod+K` | Insertar enlace |
+| `Mod+Alt+1` … `Mod+Alt+6` / `Mod+Alt+0` | Título 1 a 6 / texto normal |
+| `Mod+Shift+7` / `Mod+Shift+8` / `Mod+Shift+9` | Lista numerada / lista con viñetas / cita |
+| `Mod+Alt+T` / `Mod+Alt+I` | Insertar plantilla / imagen |
+| `Mod+Shift+R` | Empezar o detener la grabación de audio |
+| `Mod+E` | Cambiar entre editar y vista previa |
+| `Mod+Shift+E` | Alternar vista en vivo y modo fuente |
 | `Mod+Z` / `Mod+Shift+Z` | Deshacer / rehacer |
-| `Tab` / `Shift+Tab` | Aumentar / reducir la sangría; celda siguiente / anterior en una tabla |
+| `Tab` / `Shift+Tab` | Aumentar / reducir la sangría |
 | `/` | Comandos junto al cursor |
 | `[[` / `![[` | Enlazar una nota / incrustar un archivo |
 | `#` | Sugerencias de etiquetas |
+
+## Tablas
+
+| Atajo | Acción |
+|---|---|
+| `Tab` / `Shift+Tab` | Celda siguiente / anterior |
+| `Intro` | La celda de debajo |
+| `Shift+Intro` | Línea nueva dentro de la celda |
+| Flechas | Moverse por las celdas y salir de la tabla |
+| `Escape` | Salir de la tabla |
 
 ## Ratón
 
