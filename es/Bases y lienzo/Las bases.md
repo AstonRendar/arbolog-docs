@@ -41,8 +41,8 @@ y desde ahí también puedes **Duplicar** o **Eliminar vista** (una base conserv
 - **Agrupar por**: una propiedad y una dirección. Las filas se muestran en grupos, uno por valor. Un **Tablero** lo
   necesita.
 - **Filtros**: condiciones sobre las propiedades; se deben cumplir **todas las condiciones** o **cualquier
-  condición**. Los filtros anidados (grupos de *and*, *or* y *not*) se muestran, pero hay que editarlos en el archivo
-  `.base`.
+  condición**. Los filtros anidados (grupos de *and*, *or* y *not*) no se pueden cambiar aquí: usa **Editar
+  archivo**, más abajo.
 - **Límite de resultados**: muestra como mucho ese número de filas.
 
 Elige **Guardar** para escribir los cambios en el archivo `.base`.
@@ -110,6 +110,12 @@ la nota en la que está: `file.hasLink(this.file)`.
 Una base es YAML. Arbolog conserva todas las claves que no gestiona, así que los ajustes hechos en Obsidian nunca se
 pierden.
 
+**Editar archivo** abre ese texto en Arbolog, para lo que **Configurar vista** no cubre: fórmulas, filtros de toda la
+base, filtros anidados o resúmenes. Se guarda mientras escribes, como una nota, y **Ver resultados** vuelve a la vista.
+
+Una base con un error también se puede editar. En lugar de los resultados dice qué falla; elige **Editar archivo** para
+corregirlo. El mensaje sigue encima del texto hasta que la base es válida.
+
 ```yaml
 filters:
   and:
@@ -142,5 +148,8 @@ views:
 - **`views`**: el `type` de cada vista (`table`, `cards`, `list`, o `kanban` para un tablero), `name`, el orden de las
   columnas en `order`, `sort`, `groupBy`, `limit`, `filters` y `summaries`. Las tarjetas también admiten `image`,
   `imageFit`, `imageAspectRatio` y `cardSize`.
+
+En `order`, `sort`, `groupBy` e `image`, escribe el nombre de la propiedad o la fórmula tal cual, aunque lleve espacios:
+`fecha de entrega` o `formula.días que faltan`.
 
 El lenguaje de expresiones se explica en [[Fórmulas y filtros de las bases]].

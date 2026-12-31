@@ -19,7 +19,7 @@ aliases: [Errores, Preguntas frecuentes, Problemas]
 | *El código de inicio de sesión ha caducado. Vuelve a empezar.* | Vuelve a elegir **Iniciar sesión con GitHub** e introduce antes el código nuevo. |
 | *Se canceló el inicio de sesión en GitHub.* | Se rechazó la autorización en GitHub. Empieza otra vez y elige *Authorize*. |
 | *La carpeta de la bóveda ya no existe.* | La carpeta se ha movido o eliminado. Ábrela desde su nuevo sitio, o vuelve a clonarla. |
-| *Esta base no es válida: …* | El archivo `.base` tiene un error de YAML o de una expresión; el mensaje dice dónde ([[Fórmulas y filtros de las bases]]). |
+| *Esta base no es válida: …* | El archivo `.base` tiene un error de YAML o de una expresión; el mensaje dice dónde. Elige **Editar archivo** para corregirlo ([[Las bases]], [[Fórmulas y filtros de las bases]]). |
 | *El bloque de propiedades no es YAML válido; edítalo como texto.* | Corrige el YAML del principio de la nota; por ejemplo, falta un espacio después de `:` o hay unas comillas sin cerrar. |
 
 ## Preguntas
