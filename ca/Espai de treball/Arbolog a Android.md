@@ -31,6 +31,9 @@ servir a l'ordinador.
 - El botó del final de les pestanyes mostra el panell lateral: [[Propietats]], enllaços entrants,
   esquema, historial… Toca fora per tancar-lo.
 - El nom de la caixa, a la part de dalt, obre **Les meves caixes**.
+- El botó o gest **Enrere** d'Android tanca el que hi hagi obert damunt de la nota, començant per
+  l'últim que has obert: un menú, una finestra, la cerca dins d'una nota, el panell lateral o la
+  barra lateral. Quan no queda res per tancar, surt d'Arbolog.
 - Només es mostra el panell actiu, encara que a l'ordinador hi hagués panells dividits.
 - En seleccionar text surt el menú del sistema (copiar, enganxar…) en lloc del menú del botó dret
   d'Arbolog.

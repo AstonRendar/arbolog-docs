@@ -29,6 +29,9 @@ use on your computer.
 - The button at the end of the tabs shows the side panel: [[Properties]], backlinks, outline,
   history… Tap outside it to close it.
 - The vault name at the top opens **My vaults**.
+- Android's **Back** button or gesture closes what is open over the note, starting with the last
+  thing you opened: a menu, a window, the search in a note, the side panel or the sidebar. With
+  nothing left to close, it leaves Arbolog.
 - Only the active pane is shown, even if the vault was split on desktop.
 - Selecting text uses the system's menu (copy, paste…) instead of Arbolog's right-click menu.
 

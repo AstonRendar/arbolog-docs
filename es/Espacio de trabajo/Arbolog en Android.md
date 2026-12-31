@@ -27,6 +27,9 @@ Lo normal para empezar es [[Iniciar sesión con GitHub]] y clonar el repositorio
 - El botón que hay al final de las pestañas muestra el panel lateral: [[Propiedades]], enlaces entrantes, esquema,
   historial… Toca fuera para cerrarlo.
 - El nombre de la bóveda, arriba, abre **Mis bóvedas**.
+- El botón o gesto **Atrás** de Android cierra lo que esté abierto encima de la nota, empezando por lo último que abriste:
+  un menú, una ventana, la búsqueda dentro de una nota, el panel lateral o la barra lateral. Cuando no queda nada por
+  cerrar, sale de Arbolog.
 - Solo se muestra el panel activo, aunque la bóveda estuviera dividida en el ordenador.
 - Al seleccionar texto se usa el menú del sistema (copiar, pegar…) en lugar del menú del clic derecho de Arbolog.
 
